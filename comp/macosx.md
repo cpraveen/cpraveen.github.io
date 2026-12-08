@@ -335,7 +335,7 @@ defaults write com.apple.Safari DebugDisableTabHoverPreview 1
 </li>
 
 <li>
-Disable spelling correction, etc.: System Preferences --> Keyboard --> Text
+Disable spelling correction, etc.: System Preferences --> Keyboard --> Text Input --> Input Sources --> Edit
 </li>
 
 <li>

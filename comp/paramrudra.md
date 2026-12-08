@@ -35,6 +35,19 @@ spack load /w4of4ao
 
 You can add the above line to your `~/.bashrc` file.
 
+## To ssh into HPC
+
+Add this to your `~/.ssh/config` file
+
+```shell
+Host rudra
+  HostName paramrudra.cdacb.in
+  Port 4422
+  User praveenc.tifrbng
+  ForwardX11 yes
+  ForwardX11Trusted yes
+```
+
 ## To pull your own projects through git
 
 Create ssh key
@@ -48,9 +61,14 @@ Add the key from `~/.ssh/id_ed25519.pub` to your remote git repository.
 Add this to your `.ssh/config`
 
 ```text
+Host *
+   IdentityFile ~/.ssh/cluster
+   StrictHostKeyChecking=no
+
 Host github.com
    HostName ssh.github.com
    Port 443
+   StrictHostKeyChecking=yes
 ```
 
 ## Resources
