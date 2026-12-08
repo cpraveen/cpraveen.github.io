@@ -182,6 +182,7 @@ My primary research interest is CFD and its applications. I am also interested i
 <a href="comp/matplotlib.html">Matplotlib</a> |
 <a href="comp/opencode.html">OpenCode</a> |
 <a href="comp/suse.html">OpenSuse</a> |
+<a href="comp/paramrudra.html">PARAM Rudra</a> |
 <a href="comp/pbs.html">PBS</a> |
 <a href="comp/pdfjam.html">PDFJam</a> |
 <a href="comp/conda.html">Python</a> |
