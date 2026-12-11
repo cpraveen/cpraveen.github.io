@@ -108,6 +108,7 @@ See also my [academic family tree](https://www.mathgenealogy.org/id.php?id=20369
 1. Rahul Barthwal, Univ. Stuttgart, 30 Aug -- 3 Sep, 2026.
 1. Boniface Nkonga, Univ. Cote d'Azur and INRIA Sophia Antipolis, 1-29 Sep, 2026
 1. Sergey Gavrilyuk, Aix-Marseille Univ., 1-29 Sep, 2026
+1. Balachandra Suri, Dept. of Mech. Engg., IISc, 27 Oct 2026
 1. Harish Kumar, IIT Delhi, 17-27 Dec 2026
 1. Deepak Bhoriya, BITS Pilani, 19-27 Dec 2026
 1. Dinshaw  Balsara, Univ Notre Dame, 22-28 Dec 2026
